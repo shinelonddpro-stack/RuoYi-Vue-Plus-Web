@@ -97,7 +97,7 @@ const { t } = useI18n();
 const loginForm = ref<LoginData>({
   tenantId: '000000',
   username: 'admin',
-  password: 'admin123',
+  password: 'liu2024',
   rememberMe: false,
   code: '',
   uuid: ''
